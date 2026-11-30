@@ -1,58 +1,155 @@
+
 # São Paulo FC — Tradição Tricolor
 
-Projeto acadêmico de **João Pedro** para a disciplina **Desenvolvimento Front-End para Web**.
+## Descrição do projeto
 
-## Objetivo
-Criar um site informativo e responsivo sobre o São Paulo Futebol Clube, usando HTML5 semântico, CSS3 e JavaScript puro.
+Projeto acadêmico desenvolvido para a disciplina Desenvolvimento Front-End para Web.
+O site apresenta a história, as conquistas, o estádio e os principais ídolos do São Paulo Futebol Clube.
+Seu objetivo é proporcionar uma experiência informativa, interativa e responsiva para torcedores e interessados em futebol.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript puro
+- SVG
+- Git e GitHub
 
 ## Funcionalidades
-- Navegação por âncoras e menu mobile com `aria-expanded`.
-- História, tabela de títulos, estádio, agenda demonstrativa e galeria gráfica feita com CSS.
-- Formulário com validação em JavaScript e feedback acessível (não envia dados).
-- Layout responsivo com Grid, Flexbox e media queries.
-- Metadados, link para pular conteúdo e atributos de acessibilidade.
-
-## Estrutura
-```
-index.html
-css/style.css
-js/script.js
-assets/ (reservada para arquivos locais futuros)
-.gitignore
-README.md
-```
-
-## Executar
-Abra `index.html` no navegador ou utilize a extensão Live Server no VS Code. Não é necessário instalar dependências.
-
-## Testes manuais
-1. Navegue pelas seções e teste os links.
-2. Reduza a janela e verifique o menu mobile.
-3. Envie o formulário vazio, depois com campos inválidos e, por fim, com valores válidos.
-4. Inspecione Console e Network no DevTools.
-5. Teste a navegação por Tab e o layout no celular.
-
-## Git e avaliação por pares
-O estudante deve criar seu **próprio repositório público**, realizar commits descritivos, criar uma branch de desenvolvimento e abrir um Pull Request para revisão por um colega. Essas etapas não são realizadas apenas com os arquivos do ZIP.
-
-Exemplo de sequência:
-```
-git init
-git add .
-git commit -m "feat: estrutura inicial do site tricolor"
-git branch -M main
-git switch -c feature/melhorias
-# Fazer e registrar uma melhoria real antes de abrir o PR
-```
-
-## Observações
-Projeto independente, não oficial. A agenda não exibe partidas em tempo real. Imagens ilustrativas são geradas com CSS, sem depender de arquivos externos.
-
-## Funcionalidades em JavaScript
-
-O projeto utiliza JavaScript para adicionar interatividade à página.
 
 - Menu de navegação responsivo.
+- Menu dropdown.
+- História do São Paulo Futebol Clube.
+- Tabela e gráfico SVG de conquistas.
+- Imagem do estádio do Morumbi.
+- Reprodução do hino em MP3 e OGG.
+- Lista interativa de ídolos.
+- Busca de jogadores pelo nome.
+- Filtro de jogadores por posição.
+- Sistema de favoritos.
+- Contador atualizado dinamicamente.
+- Formulário de contato com validação.
 - Atualização automática do ano no rodapé.
-- Validação dos campos do formulário de contato.
-- Exibição de mensagens de confirmação e erro.
+
+## Capturas de tela
+
+### Versão desktop
+
+![Versão desktop](assets/images/desktop.png)
+
+### Versão mobile
+
+![Versão mobile](assets/images/mobile.png)
+
+## Estrutura do projeto
+
+```text
+projeto_sp/
+├── index.html
+├── css/
+│   ├── reset.css
+│   └── style.css
+├── js/
+│   └── script.js
+├── assets/
+│   ├── images/
+│   │   ├── morumbi.jpg
+│   │   ├── desktop.png
+│   │   └── mobile.png
+│   └── media/
+│       ├── tricolor.mp3
+│       └── tricolor.ogg
+├── .gitignore
+└── README.md
+```
+
+## Como executar
+
+1. Clone o repositório ou baixe os arquivos.
+2. Abra a pasta do projeto.
+3. Abra o arquivo index.html no navegador.
+
+Também é possível executar utilizando a extensão Live Server no VS Code.
+
+Não é necessário instalar bibliotecas ou dependências.
+
+## Mapa dos requisitos
+
+| Requisito | Arquivo e localização |
+|---|---|
+| Organização de pastas | Estrutura do projeto |
+| Caminhos relativos | index.html |
+| HTML5 e metadados | index.html - head |
+| Título principal | index.html - seção início |
+| Lista de informações | index.html - seção história |
+| Tabela de dados | index.html - seção títulos |
+| Links externos | index.html |
+| HTML semântico | index.html - header, nav, main, section e footer |
+| Imagem com alt | index.html - seção estádio |
+| Formulário e labels | index.html - seção contato |
+| Fieldset e legend | index.html - formulário |
+| Required e pattern | index.html - formulário |
+| Multimídia e fallback | index.html - seção galeria |
+| Gráfico SVG responsivo | index.html - seção títulos |
+| Reset e box-sizing | css/reset.css |
+| Variáveis CSS | css/style.css - :root |
+| Seletores e combinadores | css/style.css |
+| Box model | css/style.css |
+| Estados dos links | css/style.css - estados dos links |
+| Estilização de lista e tabela | css/style.css |
+| Fontes em rem | css/style.css |
+| Flexbox | css/style.css - cabeçalho |
+| Grid | css/style.css - cards |
+| Menu ativo e dropdown | index.html e css/style.css |
+| Pseudo-classes estruturais | css/style.css - lista e cards |
+| Hover e transform | css/style.css |
+| Responsividade | css/style.css - media queries |
+| Array de objetos | js/script.js - array idolos |
+| If, else if e else | js/script.js - atualizarResumo |
+| Switch | js/script.js - classificarJogador |
+| For com acumulador | js/script.js - atualizarResumo |
+| While | js/script.js - mostrarIdolos |
+| Funções e escopo local | js/script.js |
+| Const, let, Number e return | js/script.js |
+| Map | js/script.js - mostrarIdolos |
+| Filter | js/script.js - filtrarIdolos |
+| Reduce | js/script.js - atualizarResumo |
+| CreateElement e textContent | js/script.js - mostrarIdolos |
+| Delegação de eventos | js/script.js - evento da listaIdolos |
+| Busca e filtro | js/script.js - filtrarIdolos |
+| Favoritos | js/script.js - evento de clique |
+| Resumo dinâmico | js/script.js - atualizarResumo |
+| Acessibilidade | index.html e js/script.js |
+| Script com defer | index.html |
+
+## Testes manuais
+
+- Verificar a navegação entre as seções.
+- Testar o menu em dispositivos móveis.
+- Testar a reprodução do áudio.
+- Testar a busca e o filtro de jogadores.
+- Adicionar e remover favoritos.
+- Testar a validação do formulário.
+- Verificar o Console e a aba Network.
+- Verificar a navegação pelo teclado.
+
+## Versionamento
+
+O projeto utiliza Git e GitHub para controle de versões, organização das alterações em branches e integração por Pull Request.
+
+## Observações
+
+Projeto acadêmico independente, sem vínculo oficial com o São Paulo Futebol Clube.
+
+O formulário é demonstrativo e não envia informações para um servidor.
+
+A agenda de jogos não apresenta informações em tempo real.
+
+## Autor
+
+- Nome: João Pedro De Almeida Sobrinho
+- RGM: 04813203-9
+- Curso: Análise e Desenvolvimento de Sistemas
+- Disciplina: Desenvolvimento Front-End para Web
+- Professor: Jeofton Costa
+- Ano: 2026
