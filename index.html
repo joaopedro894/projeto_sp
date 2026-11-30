@@ -3,17 +3,144 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Projeto acadêmico sobre a história, títulos e estádio do São Paulo Futebol Clube.">
-<title>São Paulo FC | Tradição Tricolor</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+<title>São Paulo FC | Tradição Tricolor</title><link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<header class="topo"><div class="container cabecalho"><a class="marca" href="#inicio" aria-label="São Paulo FC - início"><span class="escudo" aria-hidden="true">SPFC</span><span>São Paulo <small>Futebol Clube</small></span></a><button class="menu-btn" id="menuBtn" aria-controls="menu" aria-expanded="false">☰ Menu</button><nav id="menu" aria-label="Navegação principal"><a href="#historia">História</a><a href="#titulos">Títulos</a><a href="#estadio">Estádio</a><a href="#jogos">Jogos</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav></div></header>
-<main id="conteudo"><section class="hero" id="inicio"><div class="container"><p class="eyebrow">1930 • São Paulo, Brasil</p><h1>Uma história escrita em <em>vermelho, branco e preto.</em></h1><p>Conheça a tradição, as conquistas e a paixão que fazem do São Paulo Futebol Clube um gigante do futebol brasileiro.</p><a class="botao" href="#historia">Explorar a história</a></div></section>
-<section id="historia" class="secao container"><p class="eyebrow">Nossa trajetória</p><h2>História do Tricolor</h2><div class="duas-colunas"><div><p>O São Paulo Futebol Clube foi fundado em 25 de janeiro de 1930. Ao longo das décadas, construiu uma trajetória marcada por grandes jogadores, conquistas nacionais e internacionais e uma torcida apaixonada.</p><p>O clube tem como casa o Estádio Cícero Pompeu de Toledo, conhecido como MorumBIS, um dos palcos mais tradicionais do futebol brasileiro.</p></div><aside class="destaque"><strong>25.01.1930</strong><span>Data de fundação do clube</span><strong>Tricolor Paulista</strong><span>Vermelho, branco e preto</span></aside></div></section>
-<section id="titulos" class="secao faixa"><div class="container"><p class="eyebrow">Conquistas</p><h2>Principais títulos</h2><div class="cards"><article class="card"><span>03</span><h3>Mundiais</h3><p>1992, 1993 e 2005</p></article><article class="card"><span>03</span><h3>Libertadores</h3><p>1992, 1993 e 2005</p></article><article class="card"><span>06</span><h3>Brasileiros</h3><p>1977, 1986, 1991, 2006, 2007 e 2008</p></article></div><div class="tabela-scroll"><table><caption>Seleção de conquistas do São Paulo FC</caption><thead><tr><th scope="col">Competição</th><th scope="col">Títulos</th><th scope="col">Anos</th></tr></thead><tbody><tr><td>Mundial Interclubes / Mundial de Clubes</td><td>3</td><td>1992, 1993, 2005</td></tr><tr><td>Copa Libertadores</td><td>3</td><td>1992, 1993, 2005</td></tr><tr><td>Campeonato Brasileiro</td><td>6</td><td>1977, 1986, 1991, 2006, 2007, 2008</td></tr><tr><td>Copa do Brasil</td><td>1</td><td>2023</td></tr></tbody></table></div></div></section>
-<section id="estadio" class="secao container"><p class="eyebrow">Nossa casa</p><h2>MorumBIS</h2><div class="duas-colunas"><div><p>Inaugurado em 1960, o Estádio Cícero Pompeu de Toledo é um símbolo do São Paulo FC. Além de partidas históricas, o estádio recebe grandes eventos culturais.</p><p>O apelido tradicional é Morumbi; atualmente, o nome comercial é MorumBIS.</p></div><div class="estadio-arte" role="img" aria-label="Ilustração estilizada das arquibancadas de um estádio com gramado"><span>ESTÁDIO</span><strong>MORUMBIS</strong><div class="campo"></div></div></div></section>
+
+<header class="topo">
+    <div class="container cabecalho">
+        <a class="marca" href="#inicio" aria-label="São Paulo FC - início">
+            <span class="escudo" aria-hidden="true">SPFC</span>
+            <span>São Paulo <small>Futebol Clube</small></span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+
+        <nav id="menu" aria-label="Navegação principal">
+            <a href="#inicio" class="ativo">Início</a>
+
+            <div class="tem-dropdown">
+                <a href="#historia">História ▾</a>
+                <div class="dropdown">
+                    <a href="#historia">Nossa trajetória</a>
+                    <a href="#titulos">Conquistas</a>
+                    <a href="#estadio">Nossa casa</a>
+                </div>
+            </div>
+
+            <a href="#titulos">Títulos</a>
+            <a href="#estadio">Estádio</a>
+            <a href="#jogos">Jogos</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#idolos">Ídolos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+</header>
+
+<main id="conteudo"><section class="hero" id="inicio"><div class="container"><p class="eyebrow">1930 • São Paulo, Brasil</p><h1>São Paulo FC — <em>Tradição Tricolor</em></h1><p>Conheça a tradição, as conquistas e a paixão que fazem do São Paulo Futebol Clube um gigante do futebol brasileiro.</p><a class="botao" href="#historia">Explorar a história</a></div></section>
+<section id="historia" class="secao container"><p class="eyebrow">Nossa trajetória</p><h2>História do Tricolor</h2><ul class="lista-tricolor">
+    <li>Fundado em 25 de janeiro de 1930</li>
+    <li>Tricampeão mundial</li>
+    <li>Tricampeão da Libertadores</li>
+</ul><div class="duas-colunas"><div><p>O São Paulo Futebol Clube foi fundado em 25 de janeiro de 1930. Ao longo das décadas, construiu uma trajetória marcada por grandes jogadores, conquistas nacionais e internacionais e uma torcida apaixonada.</p><p>O clube tem como casa o Estádio Cícero Pompeu de Toledo, conhecido como MorumBIS, um dos palcos mais tradicionais do futebol brasileiro.</p></div><aside class="destaque"><strong>25.01.1930</strong><span>Data de fundação do clube</span><strong>Tricolor Paulista</strong><span>Vermelho, branco e preto</span></aside></div></section>
+<section id="titulos" class="secao faixa"><div class="container"><p class="eyebrow">Conquistas</p><h2>Principais títulos</h2><div class="cards"><article class="card"><span>03</span><h3>Mundiais</h3><p>1992, 1993 e 2005</p></article><article class="card"><span>03</span><h3>Libertadores</h3><p>1992, 1993 e 2005</p></article><article class="card"><span>06</span><h3>Brasileiros</h3><p>1977, 1986, 1991, 2006, 2007 e 2008</p></article></div>
+<h3>Gráfico de conquistas</h3>
+
+<svg viewBox="0 0 350 190" width="100%" role="img" aria-label="Gráfico dos principais títulos do São Paulo">
+    <title>Principais títulos do São Paulo FC</title>
+
+    <text x="10" y="25" fill="currentColor">Mundiais</text>
+    <rect x="130" y="10" width="90" height="20" fill="#e30613"/>
+    <text x="230" y="25" fill="currentColor">3</text>
+
+    <text x="10" y="70" fill="currentColor">Libertadores</text>
+    <rect x="130" y="55" width="90" height="20" fill="#e30613"/>
+    <text x="230" y="70" fill="currentColor">3</text>
+
+    <text x="10" y="115" fill="currentColor">Brasileiros</text>
+    <rect x="130" y="100" width="180" height="20" fill="#e30613"/>
+    <text x="320" y="115" fill="currentColor">6</text>
+
+    <text x="10" y="160" fill="currentColor">Copa do Brasil</text>
+    <rect x="130" y="145" width="30" height="20" fill="#e30613"/>
+    <text x="170" y="160" fill="currentColor">1</text>
+</svg>
+
+<div class="tabela-scroll"><table><caption>Seleção de conquistas do São Paulo FC</caption><thead><tr><th scope="col">Competição</th><th scope="col">Títulos</th><th scope="col">Anos</th></tr></thead><tbody><tr><td>Mundial Interclubes / Mundial de Clubes</td><td>3</td><td>1992, 1993, 2005</td></tr><tr><td>Copa Libertadores</td><td>3</td><td>1992, 1993, 2005</td></tr><tr><td>Campeonato Brasileiro</td><td>6</td><td>1977, 1986, 1991, 2006, 2007, 2008</td></tr><tr><td>Copa do Brasil</td><td>1</td><td>2023</td></tr></tbody></table></div></div></section>
+<section id="estadio" class="secao container"><p class="eyebrow">Nossa casa</p><h2>MorumBIS</h2><img src="assets/images/morumbi.jpg" alt="Estádio do Morumbi, casa do São Paulo Futebol Clube" class="foto-estadio"><div class="duas-colunas"><div><p>Inaugurado em 1960, o Estádio Cícero Pompeu de Toledo é um símbolo do São Paulo FC. Além de partidas históricas, o estádio recebe grandes eventos culturais.</p><p>O apelido tradicional é Morumbi; atualmente, o nome comercial é MorumBIS.</p></div><div class="estadio-arte" role="img" aria-label="Ilustração estilizada das arquibancadas de um estádio com gramado"><span>ESTÁDIO</span><strong>MORUMBIS</strong><div class="campo"></div></div></div></section>
 <section id="jogos" class="secao faixa"><div class="container"><p class="eyebrow">Partidas</p><h2>Agenda do Tricolor</h2><div class="jogo"><p class="eyebrow">Informação demonstrativa</p><div class="confronto"><strong>São Paulo FC</strong><span>×</span><strong>Adversário a confirmar</strong></div><p>Consulte os canais oficiais para datas, horários e ingressos atualizados.</p><a href="https://www.saopaulofc.net/" target="_blank" rel="noopener noreferrer">Site oficial do clube ↗</a></div></div></section>
-<section id="galeria" class="secao container"><p class="eyebrow">Multimídia</p><h2>Galeria Tricolor</h2><div class="cards galeria"><figure class="painel painel-1"><div aria-hidden="true">SPFC</div><figcaption>As três cores que representam uma nação.</figcaption></figure><figure class="painel painel-2"><div aria-hidden="true">1930</div><figcaption>Uma tradição que atravessa gerações.</figcaption></figure><figure class="painel painel-3"><div aria-hidden="true">★ ★ ★</div><figcaption>Três conquistas mundiais históricas.</figcaption></figure></div><h3>Vídeo institucional</h3><p>Assista a vídeos e entrevistas no canal oficial do clube.</p><a class="link" href="https://www.youtube.com/@saopaulofc" target="_blank" rel="noopener noreferrer">Visitar o canal oficial no YouTube ↗</a></section>
-<section id="contato" class="secao faixa"><div class="container"><p class="eyebrow">Participe</p><h2>Fale com a gente</h2><p>Formulário demonstrativo do projeto acadêmico. Nenhuma informação é enviada a um servidor.</p><form id="formContato" novalidate><div class="campos"><div><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" minlength="3" required></div><div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div></div><label for="assunto">Assunto</label><select id="assunto" name="assunto" required><option value="">Selecione</option><option>História</option><option>Títulos</option><option>Sugestão</option></select><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" minlength="10" required></textarea><button class="botao" type="submit">Validar mensagem</button><p id="retorno" role="status" aria-live="polite"></p></form></div></section></main>
+<section id="galeria" class="secao container"><p class="eyebrow">Multimídia</p><h2>Galeria Tricolor</h2>
+<h3>Hino oficial do São Paulo FC</h3>
+<!-- Preload metadata para evitar o carregamento desnecessário do áudio -->
+<audio controls preload="metadata">
+    <source src="assets/media/tricolor.mp3" type="audio/mpeg">
+    <source src="assets/media/tricolor.ogg" type="audio/ogg">
+    Seu navegador não suporta áudio HTML5.
+</audio><div class="cards galeria"><figure class="painel painel-1"><div aria-hidden="true">SPFC</div><figcaption>As três cores que representam uma nação.</figcaption></figure><figure class="painel painel-2"><div aria-hidden="true">1930</div><figcaption>Uma tradição que atravessa gerações.</figcaption></figure><figure class="painel painel-3"><div aria-hidden="true">★ ★ ★</div><figcaption>Três conquistas mundiais históricas.</figcaption></figure></div><h3>Vídeo institucional</h3><p>Assista a vídeos e entrevistas no canal oficial do clube.</p><a class="link" href="https://www.youtube.com/@saopaulofc" target="_blank" rel="noopener noreferrer">Visitar o canal oficial no YouTube ↗</a></section>
+
+<section id="idolos" class="secao container">
+    <p class="eyebrow">Grandes jogadores</p>
+    <h2>Ídolos do Tricolor</h2>
+    <p>Conheça os jogadores que marcaram a história do São Paulo.</p>
+
+    <label for="buscaIdolos">Buscar jogador</label>
+    <input type="search" id="buscaIdolos" placeholder="Digite o nome">
+
+    <label for="filtroPosicao">Filtrar por posição</label>
+    <select id="filtroPosicao">
+        <option value="todos">Todas as posições</option>
+        <option value="Goleiro">Goleiro</option>
+        <option value="Meia">Meia</option>
+        <option value="Atacante">Atacante</option>
+        <option value="Zagueiro">Zagueiro</option>
+    </select>
+
+    <p id="resumoIdolos" aria-live="polite"></p>
+
+    <div id="listaIdolos" class="cards"></div>
+
+<section id="contato" class="secao faixa">
+    <div class="container">
+        <p class="eyebrow">Participe</p>
+        <h2>Fale com a gente</h2>
+        <p>Formulário demonstrativo do projeto acadêmico. Nenhuma informação é enviada a um servidor.</p>
+
+        <form id="formContato" novalidate>
+            <fieldset>
+                <legend>Formulário de contato</legend>
+
+                <div class="campos">
+                    <div>
+                        <label for="nome">Nome completo</label>
+                        <input id="nome" name="nome" type="text" autocomplete="name" minlength="3" pattern="[A-Za-zÀ-ÿ ]{3,}" required>
+                    </div>
+
+                    <div>
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                </div>
+
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">Selecione</option>
+                    <option>História</option>
+                    <option>Títulos</option>
+                    <option>Sugestão</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" minlength="10" required></textarea>
+
+                <button class="botao" type="submit">Validar mensagem</button>
+                <p id="retorno" role="status" aria-live="polite"></p>
+            </fieldset>
+        </form>
+    </div>
+</section>
+</main>
 <footer><div class="container"><p><strong>São Paulo FC — Projeto acadêmico</strong></p><p>Desenvolvido por João Pedro • Desenvolvimento Front-End para Web</p><p>Site independente, não oficial. Conteúdo para fins educacionais.</p><p>© <span id="ano"></span> • <a href="#inicio">Voltar ao topo ↑</a></p></div></footer>
 </body></html>
